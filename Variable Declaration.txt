@@ -1,0 +1,27 @@
+// Variable Declaration
+let name = "arjun";
+const age = 20;
+
+console.log("Name:", name);
+console.log("Age:", age);
+
+// if-else example
+if (age >= 18) {
+  console.log("You are an adult");
+} else {
+  console.log("You are a minor");
+}
+
+// Loop: print numbers from 1 to 10
+for (let i = 1; i <= 10; i++) {
+  console.log(i);
+}
+
+// Simple function: add two numbers
+function add(a, b) {
+  return a + b;
+}
+
+// Calling the function
+let result = add(5, 3);
+console.log("Sum:", result);
